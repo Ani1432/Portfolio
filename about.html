@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Aniket</title>
+    <style>
+        /* ---------- Global Styles ---------- */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* ---------- Navbar ---------- */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #222;
+            padding: 1rem 2rem;
+        }
+
+        .logo {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        .nav-links li a.active {
+            color: #00ff99;
+        }
+
+        /* ---------- Content Section ---------- */
+        .content {
+            flex: 1;
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 10px;
+            animation: fadeIn 0.8s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+
+        .section-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            margin-bottom: 25px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s;
+        }
+
+        .section-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+        }
+
+        .section-card h2 {
+            color: #00b894;
+            margin-bottom: 10px;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            display: inline-block;
+            background: #00b894;
+            color: white;
+            margin: 5px;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* ---------- Footer ---------- */
+        footer {
+            text-align: center;
+            background: #222;
+            color: white;
+            padding: 10px;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">A̷n̷i̷k̷e̷t̷</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="content">
+
+        <!-- About Me -->
+        <div class="section-card">
+            <h2>About Me</h2>
+            <p>
+                I am Aniket Mirji, a 7th-semester Electrical & Electronics Engineering student passionate about technology and problem-solving.
+                Currently focusing on building a strong foundation in software development, particularly using Java, and working on impactful projects that bridge
+                the gap between hardware and software.
+            </p>
+        </div>
+
+        <!-- Education Section -->
+        <div class="section-card">
+            <h2>🎓 Education</h2>
+            <p><strong>BE - Electrical & Electronics Engineering</strong></p>
+            <p>New Horizon College of Engineering (2021 - 2025)</p>
+            <p>CGPA: 8.0 (expected)</p>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="section-card">
+            <h2>💻 Technical Skills</h2>
+            <ul class="skills-list">
+                <li>Java</li>
+                <li>HTML & CSS</li>
+                <li>JavaScript</li>
+                <li>MATLAB</li>
+                <li>IoT Projects</li>
+            </ul>
+        </div>
+
+        <!-- Interests Section -->
+        <div class="section-card">
+            <h2>🚀 Interests</h2>
+            <p>
+                I enjoy building IoT-based automation systems, creating portfolio websites, working on power electronics projects,
+                and exploring modern software technologies. My goal is to become a software developer and contribute to impactful solutions.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Aniket. All rights reserved.</p>
+    </footer>
+</body>
+</html>

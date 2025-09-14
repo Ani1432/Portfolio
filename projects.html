@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Munna</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* ====== Page Styling ====== */
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background: #f7f8fa;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #1e293b;
+            padding: 1rem 2rem;
+            color: white;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #38bdf8;
+        }
+
+        .content {
+            flex: 1;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .content h1 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: #0f172a;
+        }
+
+        /* ====== Projects Grid ====== */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 1rem;
+        }
+
+        .project-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: left;
+            cursor: pointer;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px) scale(1.03);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+        }
+
+        .project-card h3 {
+            color: #1e293b;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-card p {
+            color: #475569;
+            font-size: 0.95rem;
+        }
+
+        /* ====== Footer ====== */
+        footer {
+            background: #1e293b;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: auto;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">A̷n̷i̷k̷e̷t̷</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <section class="content">
+        <h1>My Projects</h1>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>⚡ Smart Energy Management System</h3>
+                <p>MATLAB + IoT based system for solar-battery-load optimization. Improves efficiency & reduces energy costs.</p>
+            </div>
+            <div class="project-card">
+                <h3>🪖 Smart Safety Helmet</h3>
+                <p>ESP32, GPS, GSM based helmet for worker safety alerts. Real-time location & fall detection included.</p>
+            </div>
+            <div class="project-card">
+                <h3>🌐 Professional Portfolio Website</h3>
+                <p>Responsive website hosted on GitHub Pages showcasing my skills, projects, and achievements.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Aniket. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
